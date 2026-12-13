@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/a-h/templ v0.3.1118
 	github.com/go-logr/logr v1.4.4
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/time v0.16.0
